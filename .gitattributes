@@ -1,1 +1,4 @@
-img/*.mp4 filter=lfs diff=lfs merge=lfs -text
+data/videos/originales/*.mp4 filter=lfs diff=lfs merge=lfs -text
+data/roboflow/exports/v2/*.zip filter=lfs diff=lfs merge=lfs -text
+results/modelos/*.pt filter=lfs diff=lfs merge=lfs -text
+data/roboflow/exports/v2-local/*.zip filter=lfs diff=lfs merge=lfs -text

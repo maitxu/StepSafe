@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['papelera', 'poste', 'senal']
+
+roboflow:
+  workspace: maitanes-workspace
+  project: stepsafe-desde-cero
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/maitanes-workspace/stepsafe-desde-cero/2

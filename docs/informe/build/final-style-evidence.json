@@ -1,0 +1,155 @@
+{
+  "input": "C:\\repositories\\yolo\\StepSafe\\docs\\informe\\StepSafe_informe_vivo.docx",
+  "fonts_by_char_count": {
+    "Arial": 4538
+  },
+  "direct_run_formatting_runs": 138,
+  "direct_paragraph_formatting_paragraphs": 123,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "\u00a0StepSafe",
+      "style": "Normal"
+    },
+    {
+      "para_index": 49,
+      "text": "Fuente o conjunto",
+      "style": "Normal"
+    },
+    {
+      "para_index": 50,
+      "text": "Evidencia localizada",
+      "style": "Normal"
+    },
+    {
+      "para_index": 51,
+      "text": "Estado y l\u00edmite",
+      "style": "Normal"
+    },
+    {
+      "para_index": 64,
+      "text": "M\u00e9trica",
+      "style": "Normal"
+    },
+    {
+      "para_index": 65,
+      "text": "Resultado",
+      "style": "Normal"
+    },
+    {
+      "para_index": 66,
+      "text": "Comentario",
+      "style": "Normal"
+    },
+    {
+      "para_index": 79,
+      "text": "Paso",
+      "style": "Normal"
+    },
+    {
+      "para_index": 80,
+      "text": "Entrega verificable",
+      "style": "Normal"
+    },
+    {
+      "para_index": 81,
+      "text": "Estado",
+      "style": "Normal"
+    },
+    {
+      "para_index": 103,
+      "text": "Apartado",
+      "style": "Normal"
+    },
+    {
+      "para_index": 104,
+      "text": "Evidencia de la r\u00fabrica",
+      "style": "Normal"
+    },
+    {
+      "para_index": 105,
+      "text": "Estado de evidencia",
+      "style": "Normal"
+    },
+    {
+      "para_index": 166,
+      "text": "Versi\u00f3n",
+      "style": "Normal"
+    },
+    {
+      "para_index": 167,
+      "text": "Fecha",
+      "style": "Normal"
+    },
+    {
+      "para_index": 168,
+      "text": "Cambio",
+      "style": "Normal"
+    },
+    {
+      "para_index": 172,
+      "text": "StepSafe     DETECCI\u00d3N DE OBJETOS EST\u00c1TICOS",
+      "style": "Header"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "StepSafe",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "INFORME DE PROYECTO",
+        "style": "Normal"
+      },
+      {
+        "para_index": 11,
+        "run_text": "Alcance de la primera versi\u00f3n",
+        "style": "Heading 2"
+      },
+      {
+        "para_index": 13,
+        "run_text": "Criterio de \u00e9xito y error prioritario",
+        "style": "Heading 2"
+      },
+      {
+        "para_index": 17,
+        "run_text": "2.1 Datos localizados",
+        "style": "Heading 2"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 49,
+        "text": "Fuente o conjunto",
+        "style": "Normal"
+      },
+      {
+        "para_index": 50,
+        "text": "Evidencia localizada",
+        "style": "Normal"
+      },
+      {
+        "para_index": 51,
+        "text": "Estado y l\u00edmite",
+        "style": "Normal"
+      },
+      {
+        "para_index": 52,
+        "text": "Muestra ROD del proyecto",
+        "style": "Normal"
+      },
+      {
+        "para_index": 53,
+        "text": "159 registros en el manifiesto: 93 train, 33 validaci\u00f3n y 33 test. Hay 50 im\u00e1genes asignadas a cada clase y 9 negativas.",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

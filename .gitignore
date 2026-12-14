@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+data/fuentes/rod/.cache/
+docs/informe/build/authoring_copy.docx
+docs/informe/build/package_rebuilt.docx

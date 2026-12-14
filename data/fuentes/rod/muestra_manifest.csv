@@ -1,0 +1,160 @@
+﻿split,imagen,etiqueta_origen,clases_origen,clases_proyecto,fuente
+train,IMG_01936.jpg,IMG_01936.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02021.jpg,IMG_02021.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02142.jpg,IMG_02142.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02231.jpg,IMG_02231.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02320.jpg,IMG_02320.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02331.jpg,IMG_02331.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02699.jpg,IMG_02699.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_02705.jpg,IMG_02705.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_03523.jpg,IMG_03523.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_03920.jpg,IMG_03920.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_04072.jpg,IMG_04072.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_04856.jpg,IMG_04856.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_04896.jpg,IMG_04896.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_04970.jpg,IMG_04970.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_04998.jpg,IMG_04998.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_05070.jpg,IMG_05070.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_05295.jpg,IMG_05295.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06151.jpg,IMG_06151.txt,"Person,Traffic sign,Pedestrian crosswalk",señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06159.jpg,IMG_06159.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06160.jpg,IMG_06160.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06161.jpg,IMG_06161.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06251.jpg,IMG_06251.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06252.jpg,IMG_06252.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06253.jpg,IMG_06253.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06254.jpg,IMG_06254.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06255.jpg,IMG_06255.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06264.jpg,IMG_06264.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06265.jpg,IMG_06265.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06266.jpg,IMG_06266.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_06267.jpg,IMG_06267.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07606.jpg,IMG_07606.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07607.jpg,IMG_07607.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07608.jpg,IMG_07608.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07609.jpg,IMG_07609.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07610.jpg,IMG_07610.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07611.jpg,IMG_07611.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07612.jpg,IMG_07612.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07613.jpg,IMG_07613.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07614.jpg,IMG_07614.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07615.jpg,IMG_07615.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07616.jpg,IMG_07616.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07617.jpg,IMG_07617.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07618.jpg,IMG_07618.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07619.jpg,IMG_07619.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07620.jpg,IMG_07620.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07684.jpg,IMG_07684.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07685.jpg,IMG_07685.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07686.jpg,IMG_07686.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07687.jpg,IMG_07687.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07688.jpg,IMG_07688.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07689.jpg,IMG_07689.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07690.jpg,IMG_07690.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07691.jpg,IMG_07691.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07692.jpg,IMG_07692.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07693.jpg,IMG_07693.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07694.jpg,IMG_07694.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07695.jpg,IMG_07695.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07696.jpg,IMG_07696.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07697.jpg,IMG_07697.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_07698.jpg,IMG_07698.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10611.jpg,IMG_10611.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10612.jpg,IMG_10612.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10613.jpg,IMG_10613.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10614.jpg,IMG_10614.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10615.jpg,IMG_10615.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10616.jpg,IMG_10616.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10617.jpg,IMG_10617.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10618.jpg,IMG_10618.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10619.jpg,IMG_10619.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10620.jpg,IMG_10620.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10621.jpg,IMG_10621.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10622.jpg,IMG_10622.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10623.jpg,IMG_10623.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10624.jpg,IMG_10624.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10625.jpg,IMG_10625.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10626.jpg,IMG_10626.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10627.jpg,IMG_10627.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10628.jpg,IMG_10628.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10629.jpg,IMG_10629.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10630.jpg,IMG_10630.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10631.jpg,IMG_10631.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10632.jpg,IMG_10632.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10633.jpg,IMG_10633.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10634.jpg,IMG_10634.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10635.jpg,IMG_10635.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10636.jpg,IMG_10636.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10637.jpg,IMG_10637.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10638.jpg,IMG_10638.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10639.jpg,IMG_10639.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_10640.jpg,IMG_10640.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_00001.jpg,IMG_00001.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_00002.jpg,IMG_00002.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+train,IMG_00003.jpg,IMG_00003.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_20945.jpg,IMG_20945.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_21001.jpg,IMG_21001.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_21114.jpg,IMG_21114.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22000.jpg,IMG_22000.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22030.jpg,IMG_22030.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22326.jpg,IMG_22326.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22327.jpg,IMG_22327.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22351.jpg,IMG_22351.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22352.jpg,IMG_22352.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22361.jpg,IMG_22361.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22410.jpg,IMG_22410.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22618.jpg,IMG_22618.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22619.jpg,IMG_22619.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22624.jpg,IMG_22624.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22626.jpg,IMG_22626.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22627.jpg,IMG_22627.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22628.jpg,IMG_22628.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22629.jpg,IMG_22629.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22630.jpg,IMG_22630.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22631.jpg,IMG_22631.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22677.jpg,IMG_22677.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22678.jpg,IMG_22678.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22679.jpg,IMG_22679.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22680.jpg,IMG_22680.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22681.jpg,IMG_22681.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22682.jpg,IMG_22682.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22683.jpg,IMG_22683.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22684.jpg,IMG_22684.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_22685.jpg,IMG_22685.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_23425.jpg,IMG_23425.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_20816.jpg,IMG_20816.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_20817.jpg,IMG_20817.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+valid,IMG_20818.jpg,IMG_20818.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19617.jpg,IMG_19617.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19620.jpg,IMG_19620.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19632.jpg,IMG_19632.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19654.jpg,IMG_19654.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19712.jpg,IMG_19712.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19713.jpg,IMG_19713.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19714.jpg,IMG_19714.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19730.jpg,IMG_19730.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19804.jpg,IMG_19804.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19805.jpg,IMG_19805.txt,Traffic sign,señal,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19858.jpg,IMG_19858.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19866.jpg,IMG_19866.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19867.jpg,IMG_19867.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19876.jpg,IMG_19876.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19877.jpg,IMG_19877.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19878.jpg,IMG_19878.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19879.jpg,IMG_19879.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20051.jpg,IMG_20051.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20054.jpg,IMG_20054.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20055.jpg,IMG_20055.txt,Dustbin,papelera,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20088.jpg,IMG_20088.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20089.jpg,IMG_20089.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20090.jpg,IMG_20090.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20091.jpg,IMG_20091.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20092.jpg,IMG_20092.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20093.jpg,IMG_20093.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20094.jpg,IMG_20094.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20095.jpg,IMG_20095.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20413.jpg,IMG_20413.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_20414.jpg,IMG_20414.txt,Electrical Pole,poste,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19187.jpg,IMG_19187.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19188.jpg,IMG_19188.txt,Manhole,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO
+test,IMG_19189.jpg,IMG_19189.txt,Car,,https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO

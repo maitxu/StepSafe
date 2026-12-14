@@ -1,77 +1,53 @@
-# Dataset de obstáculos visuales
+# StepSafe
 
-Carpeta de datos para el proyecto YOLO de detección de obstáculos en aceras.
+Proyecto educativo de visión artificial para detectar postes, señales y papeleras en imágenes de aceras. Es un prototipo: no estima distancias, no decide si un obstáculo invade la trayectoria y no sirve para guiar a una persona.
 
-## Qué incluye
-
-- `descargar_muestra.py`: descarga una muestra anotada de postes, señales de tráfico y papeleras.
-- `data.yaml`: configuración para Ultralytics YOLO.
-- `FUENTES_Y_LICENCIA.md`: procedencia, atribución y notas de uso.
-- `muestra_manifest.csv`: lista de imágenes seleccionadas, partición, clases de origen y fuente.
-- `train/`, `valid/`, `test/`: carpetas que se rellenan al ejecutar el descargador.
-
-La muestra ya está descargada: **159 imágenes y sus etiquetas** (93 entrenamiento, 33 validación y 33 prueba), aproximadamente 13 MB. El descargador obtiene solo una muestra de la fuente y guarda las etiquetas en formato YOLO.
-
-## Descargar las imágenes
-
-Desde PowerShell, en esta carpeta, ejecutad:
-
-```powershell
-python .\descargar_muestra.py
-```
-
-El script usa únicamente la biblioteca estándar de Python. Necesita conexión a Internet para repetir o completar la descarga. Elige hasta 30 imágenes por clase para entrenamiento, 10 por clase para validación y 10 por clase para prueba, más algunas imágenes negativas. No descarga el dataset completo.
-
-Las clases del dataset de origen se convierten así:
-
-| ID YOLO del proyecto | Clase | Clase original |
-|---:|---|---|
-| 0 | poste | Electrical Pole |
-| 1 | señal | Traffic sign |
-| 2 | papelera | Dustbin |
-
-## Estructura resultante
+## Estructura del repositorio
 
 ```text
-dataset_obstaculos_visuales/
-  data.yaml
-  train/images/  train/labels/
-  valid/images/  valid/labels/
-  test/images/   test/labels/
+StepSafe/
+├── README.md
+├── data/
+│   ├── fuentes/
+│   │   ├── rod/                     # muestra fuente, etiquetas y manifiesto
+│   │   └── fotos_reales_donostialdea/ # 5 fotos locales, sin etiquetas YOLO
+│   ├── roboflow/exports/v2/         # ZIP actual: 200 imágenes
+│   ├── procesados/rod_159_baseline/ # copia limpia de referencia, 93/33/33
+│   └── videos/originales/           # 7 vídeos de captura
+├── docs/
+│   ├── rubrica/                     # enunciado de la tarea
+│   ├── informe/                     # informe vivo, auditoría y plan
+│   ├── identidad/                   # guía, logos y plantilla StepSafe
+│   ├── presentacion/                # diapositivas y fuente editable
+│   └── referencias/                 # documentación complementaria
+├── notebooks/
+│   └── entrenamiento_yolo_stepsafe_v2.ipynb
+├── tools/data/
+│   └── preparar_exportacion_roboflow.py
+└── results/                         # pesos, métricas y demo cuando se generen
 ```
 
-Los ficheros de etiquetas usan el formato YOLO: `clase x_centro y_centro ancho alto`, con coordenadas normalizadas entre 0 y 1.
+Las exportaciones antiguas, plantillas originales y una copia histórica del repositorio están en `../archive/`, no hacen falta para ejecutar el proyecto actual.
 
-## Ejecutar una prueba rápida
+## Entrenamiento didáctico
 
-Desde la raíz del proyecto, instalad Ultralytics si aún no está instalado:
+Abre `notebooks/entrenamiento_yolo_stepsafe_v2.ipynb` en Google Colab, selecciona GPU si está disponible y ejecuta las celdas en orden. Cuando el cuaderno lo pida, sube:
 
-```powershell
-python -m pip install ultralytics
-```
+`data/roboflow/exports/v2-local/StepSafe_v2_separacion_local.yolov11.zip`
 
-Para entrenar una primera versión pequeña:
+El notebook instala Ultralytics en Colab, reescribe el YAML con rutas correctas para el ZIP local y entrena YOLO11n. Usa `data/roboflow/exports/v2-local/StepSafe_v2_separacion_local.yolov11.zip`, derivado localmente de la v2 sin volver a Roboflow. La exportación original sigue intacta. No requiere una clave API de Roboflow. La plantilla genérica original está archivada fuera del repositorio en `../archive/notebooks/entrenamiento_yolo_roboflow_original.ipynb`, no es el cuaderno de StepSafe.
 
-```powershell
-yolo detect train model=yolov8n.pt data=dataset_obstaculos_visuales/data.yaml epochs=20 imgsz=640
-```
+## Datos actuales y límites
 
-Ultralytics guardará el mejor modelo bajo `runs/detect/train/weights/best.pt`. Evaluadlo una sola vez en la partición reservada:
+- Exportación original Roboflow v2: 200 imágenes, 158/34/8. La derivación local para entrenar y evaluar también contiene 200 imágenes, ahora en 128/49/23, distribuye las 75 fotos añadidas en 45/15/15. Una etiqueta vacía de validación se corrigió para incluir una papelera visible.
+- La exportación original dejó las 75 fotos nuevas solo en train. La derivación local reserva 15 fotos para validación y 15 para test. Test también incluye 8 fotogramas de un clip, el resultado seguirá siendo preliminar y requiere revisión manual de similitud y etiquetas.
+- En el ZIP original había tres negativos en train. En la derivación local se añadió una caja para una papelera visible en una imagen de validación que estaba vacía. La copia corregida tiene un negativo en train y otro en test.
+- El orden de clases de Roboflow v2 es `0 papelera`, `1 poste`, `2 senal`. La copia local ROD usa otro orden. No mezcles sus etiquetas sin remapear los IDs.
+- La exportación v2 marca el proyecto como privado. Revisa las licencias y atribuciones de cada fuente antes de publicar o redistribuir imágenes.
+- La carpeta `data/fuentes/fotos_reales_donostialdea/` contiene 5 fotos locales sin etiquetar, no equivale a las 75 fotos del ZIP.
 
-```powershell
-yolo detect val model=runs/detect/train/weights/best.pt data=dataset_obstaculos_visuales/data.yaml split=test
-```
+La auditoría completa está en [`docs/informe/AUDITORIA_roboflow_v2.md`](docs/informe/AUDITORIA_roboflow_v2.md), y el avance según la rúbrica en [`docs/informe/PLAN_DE_TRABAJO.md`](docs/informe/PLAN_DE_TRABAJO.md). El informe vivo está en [`docs/informe/StepSafe_informe_vivo.docx`](docs/informe/StepSafe_informe_vivo.docx).
 
-Para mostrar una foto anotada:
+La referencia YOLO11n terminó en 20 épocas. La tercera ejecución permitió 50 épocas con parada temprana y se detuvo en la 39, con mejor resultado en la 24. En validación obtuvo P 0,387, R 0,272, mAP50 0,246 y mAP50-95 0,114, frente a 0,463, 0,253, 0,252 y 0,107 de la referencia. La comparación con OpenCV en las mismas 49 imágenes, clase agnóstica e IoU 0,50 dio P 0,000 y R 0,000 para contornos, frente a P 0,505 y R 0,201 para YOLO a confianza 0,25. YOLO supera el baseline, pero su recall es demasiado bajo para guiar a una persona.
 
-```powershell
-yolo detect predict model=runs/detect/train/weights/best.pt source=dataset_obstaculos_visuales/test/images
-```
-
-La muestra es pequeña; tomad el entrenamiento como prototipo para la asignatura, no como detector listo para uso real.
-
-## Alcance de la muestra
-
-La muestra sirve para probar el flujo, hacer una demo y comparar resultados iniciales. No la presentéis como un conjunto representativo de las calles de vuestra ciudad: procede de varias fuentes y lugares. Indicad esta limitación en el informe y conservad `test` separado de las decisiones que toméis durante el ajuste.
-
-El descargador selecciona por clase dentro de cada partición publicada por el conjunto de origen. No mezcla las particiones. Revisad en Trello que la tarjeta de datos incluya la fuente y esta limitación.
+La tercera ejecución se eligió en validación y se evaluó una sola vez en el conjunto test. Sobre 23 imágenes y 115 objetos obtuvo P 0,453, R 0,257, mAP50 0,238 y mAP50-95 0,107. Por clase, los resultados más débiles corresponden a poste, con P 0,170, R 0,241, mAP50 0,129 y mAP50-95 0,0468. La muestra test incluye 15 fotos añadidas y 8 fotogramas de un único vídeo. Las métricas son preliminares y no justifican usar el prototipo para navegación. Los pesos y salidas de Colab todavía deben descargarse al repositorio para conservarlos.

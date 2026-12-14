@@ -1,0 +1,51 @@
+{
+  "input": "C:\\repositories\\yolo\\StepSafe\\docs\\identidad\\StepSafe_modelo_documento.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 5,
+  "direct_paragraph_formatting_paragraphs": 0,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "StepSafe",
+      "style": "Normal"
+    },
+    {
+      "para_index": 33,
+      "text": "StepSafe     DETECCI\u00d3N DE OBJETOS EST\u00c1TICOS",
+      "style": "Header"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "StepSafe",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "MODELO DE DOCUMENTO",
+        "style": "Normal"
+      },
+      {
+        "para_index": 33,
+        "run_text": "StepSafe",
+        "style": "Header"
+      },
+      {
+        "para_index": 33,
+        "run_text": "     DETECCI\u00d3N DE OBJETOS EST\u00c1TICOS",
+        "style": "Header"
+      },
+      {
+        "para_index": 34,
+        "run_text": "[Curso / equipo]  \u00b7  [Fecha]",
+        "style": "Footer"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

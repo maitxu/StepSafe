@@ -1,0 +1,7 @@
+"archivo","split","ciudad","tipo","grupo_escena","autor_y_licencia","fuente"
+"train\images\errenteria_beheko_kalea.jpg","train","Errenteria","calle","beheko_kalea","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Beheko_kalea_Errenteria.jpg"
+"train\images\errenteria_iztieta_francis.jpg","train","Errenteria","calle","iztieta_francis","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Iztieta_francis_Errenteria_orereta.jpg"
+"train\images\errenteria_renteria_06.jpg","train","Errenteria","calle","renteria_06","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Renter%C3%ADa_-_06.jpg"
+"test\images\errenteria_edificios_05.jpg","test","Errenteria","calle","edificios_05","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Renter%C3%ADa_-_Edificios_05.jpg"
+"test\images\errenteria_papelera.jpg","test","Errenteria","papelera","papelera_atzetik","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Errenteria_Orereta_papelera_atzetik.jpg"
+"train\images\donostia_farola_plaza_pinares.jpg","train","Donostia","farola","de_pinares_plaza","Consultar ficha de Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Street-light-Donostia-San-Sebastian.jpg"
