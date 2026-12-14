@@ -1,0 +1,7 @@
+﻿caso,imagen,umbral,numero_detecciones
+objeto_visible,objeto_visible.jpg,0.25,3
+objeto_visible,objeto_visible.jpg,0.5,1
+caso_dificil,caso_dificil.jpg,0.25,0
+caso_dificil,caso_dificil.jpg,0.5,0
+sin_objetos,sin_objetos.jpg,0.25,0
+sin_objetos,sin_objetos.jpg,0.5,0
