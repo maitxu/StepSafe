@@ -19,3 +19,5 @@ python tools/data/separar_dataset_local.py
 ```
 
 Antes de interpretar el test, el equipo debe revisar a mano etiquetas y escenas: el hash identifica duplicados exactos, pero no escenas parecidas. Test contiene 15 fotos añadidas y 8 fotogramas de un mismo vídeo, por lo que la evaluación es preliminar y no demuestra que un camino esté libre. Revisad además la procedencia y los permisos de las fotos antes de redistribuirlas.
+
+La ampliación experimental derivada de esta partición se versiona por separado como v3 en `../v3-local/StepSafe_v3_aumentado.yolov11.zip`. La v2 base no se modifica.

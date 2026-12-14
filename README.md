@@ -21,7 +21,8 @@ StepSafe/
 │   ├── presentacion/                # diapositivas y fuente editable
 │   └── referencias/                 # documentación complementaria
 ├── notebooks/
-│   └── entrenamiento_yolo_stepsafe_v2.ipynb
+│   ├── entrenamiento_yolo_stepsafe_v2.ipynb       # entrenamiento base
+│   └── entrenamiento_yolo_stepsafe_v2_v3.ipynb    # comparación v2/v3 y guardado de resultados
 ├── tools/data/
 │   └── preparar_exportacion_roboflow.py
 └── results/                         # pesos, métricas y demo cuando se generen
@@ -31,7 +32,7 @@ Las exportaciones antiguas, plantillas originales y una copia histórica del rep
 
 ## Entrenamiento didáctico
 
-Abre `notebooks/entrenamiento_yolo_stepsafe_v2.ipynb` en Google Colab, selecciona GPU si está disponible y ejecuta las celdas en orden. Cuando el cuaderno lo pida, sube:
+Para entrenar y guardar cada ejecución, abre `notebooks/entrenamiento_yolo_stepsafe_v2_v3.ipynb` en Google Colab, selecciona GPU si está disponible y ejecuta las celdas en orden. El cuaderno identifica v2 o v3 por el ZIP que subes y descarga un paquete de resultados con la versión y fecha. Guárdalo en `results/entrenamientos/`. Reinicia Colab antes de entrenar la otra versión. Cuando el cuaderno lo pida, sube el ZIP de la versión elegida:
 
 `data/roboflow/exports/v2-local/StepSafe_v2_separacion_local.yolov11.zip`
 
@@ -51,3 +52,7 @@ La auditoría completa está en [`docs/informe/AUDITORIA_roboflow_v2.md`](docs/i
 La referencia YOLO11n terminó en 20 épocas. La tercera ejecución permitió 50 épocas con parada temprana y se detuvo en la 39, con mejor resultado en la 24. En validación obtuvo P 0,387, R 0,272, mAP50 0,246 y mAP50-95 0,114, frente a 0,463, 0,253, 0,252 y 0,107 de la referencia. La comparación con OpenCV en las mismas 49 imágenes, clase agnóstica e IoU 0,50 dio P 0,000 y R 0,000 para contornos, frente a P 0,505 y R 0,201 para YOLO a confianza 0,25. YOLO supera el baseline, pero su recall es demasiado bajo para guiar a una persona.
 
 La tercera ejecución se eligió en validación y se evaluó una sola vez en el conjunto test. Sobre 23 imágenes y 115 objetos obtuvo P 0,453, R 0,257, mAP50 0,238 y mAP50-95 0,107. Por clase, los resultados más débiles corresponden a poste, con P 0,170, R 0,241, mAP50 0,129 y mAP50-95 0,0468. La muestra test incluye 15 fotos añadidas y 8 fotogramas de un único vídeo. Las métricas son preliminares y no justifican usar el prototipo para navegación. Los pesos y salidas de Colab todavía deben descargarse al repositorio para conservarlos.
+
+### Dataset v3 con augmenting fotométrico
+
+Se conserva v2 como base y se creó `data/roboflow/exports/v3-local/StepSafe_v3_aumentado.yolov11.zip` con una variante moderada de brillo/contraste por imagen de train: 256 train, 49 validación y 23 test. Las cajas se mantienen porque no se altera la geometría. El cuaderno permite usar este ZIP o el base. Compara los resultados de validación con las mismas condiciones; evalúa test una sola vez, después de elegir el modelo.
