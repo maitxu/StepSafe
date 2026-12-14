@@ -1,6 +1,6 @@
 # StepSafe · plan de trabajo para la entrega
 
-**Estado:** trabajo en curso · **Versión:** 4.0 · **Actualizado:** 12/12/2026  
+**Estado:** trabajo en curso · **Versión:** 4.1 · **Actualizado:** 14/12/2026
 **Identidad visual:** azul petróleo `#102D3B`, turquesa `#087E83` y `#00B8B4`, crema `#F7EBD4`, blanco roto `#FBFCFA`, verde niebla `#E8F4F2`.
 
 Este plan sigue la rúbrica y el informe vivo. No se anotarán como hechos los entrenamientos, resultados o pruebas hasta que haya evidencia guardada.
@@ -25,6 +25,18 @@ Roboflow para anotar y versionar los datos. El entrenamiento se hace en Google C
 | 9 | Preparar demo reproducible con salida ante incertidumbre y medir latencia/FPS si es vídeo. | Notebook de inferencia, imágenes anotadas y CSV guardados. | Parcial. Falta una negativa válida y la demo para exposición |
 | 10 | Revisar privacidad/licencias, atribución y RIA, terminar diapositivas y defensa de los integrantes. | README, ficha de datos, RIA, presentación y guion. | Pendiente |
 
+## Organización inmediata del equipo
+
+Los dos primeros pasos de coordinación ya están hechos: el commit está en GitHub y el compañero ha sincronizado su copia. Confirmado el 14/12/2026.
+
+| Responsable | Trabajo que puede avanzar en paralelo | Resultado que debe guardar |
+|---|---|---|
+| Integrante A | Repetir Hello World con una imagen negativa válida que no contenga ninguna de las tres clases. Ejecutar esa imagen a confianza 0,25 y 0,50, conservar las salidas y actualizar el CSV. | Imagen negativa original, dos salidas anotadas, CSV actualizado y nombre de la imagen en el cuaderno. No reutilizar el caso difícil como negativo. |
+| Integrante B | Revisar fuentes, licencias y atribuciones del conjunto; anotar el origen y las condiciones de uso de cada fuente, y revisar si hay escenas casi idénticas entre train, validación y test. No modificar las particiones ni las etiquetas reservadas. | Tabla de fuentes/licencias y registro de posibles escenas similares con sus nombres de archivo. |
+| Ambos, después | Con las dos tareas anteriores listas, preparar la demo de exposición: un acierto y un fallo, explicar límites y decidir quién presenta cada parte. | Guion breve y demo reproducible con archivos de entrada y salida guardados. |
+
+Los integrantes pueden intercambiar las tareas A y B. Para evitar conflictos, cada uno debe trabajar en archivos distintos y comunicar el resultado antes de editar el plan o el informe compartido.
+
 ## Qué ya hay en el repositorio
 
 - Informe vivo corporativo: `docs/informe/StepSafe_informe_vivo.docx`.
@@ -39,7 +51,7 @@ Roboflow para anotar y versionar los datos. El entrenamiento se hace en Google C
 - En el ZIP original, las 75 imágenes nuevas y los tres negativos estaban en train. La derivación local reparte las fotos nuevas 45/15/15. Una etiqueta de validación se corrigió para incluir una papelera visible. La copia corregida contiene un negativo en train y otro en test.
 - El ZIP original contiene 42 fotogramas de 7 vídeos agrupados por clip, ningún clip cruza particiones. En la copia local, validación y test incluyen 15 fotos añadidas cada una, test conserva además 8 fotogramas de un clip. Las imágenes nuevas se asignaron mediante manifiesto reproducible, las cajas y clases de las 30 fotos reservadas fueron revisadas visualmente, falta comprobar fuentes/licencias y descartar escenas muy parecidas.
 - La plantilla original está archivada fuera del repositorio en `../archive/notebooks/`, descarga otro dataset y usa una clave API/deploy. La copia didáctica está en `notebooks/entrenamiento_yolo_stepsafe_v2.ipynb` y no pide clave.
-- El entrenamiento y la evaluación final están registrados. El cuaderno de Hello World se ejecutó y sus imágenes anotadas y CSV están en `results/demo/`. La primera imagen negativa duplicó el caso difícil y hay que repetirla con una imagen distinta. La exportación Roboflow v2 original se conserva sin cambios, no se necesita volver a acceder a Roboflow.
+- El entrenamiento y la evaluación final están registrados. El cuaderno de Hello World se ejecutó y sus imágenes anotadas y CSV están en `results/demo/`. La imagen negativa anterior duplicó el caso difícil; está pendiente repetir esa inferencia con una negativa válida. La exportación Roboflow v2 original se conserva sin cambios, no se necesita volver a acceder a Roboflow.
 - Se generó `data/procesados/rod_159_baseline/`, una copia local en estructura YOLO con manifiesto, configuración y README, el conjunto original sigue intacto.
 
 ## Entrega final que construiremos
@@ -52,4 +64,4 @@ Roboflow para anotar y versionar los datos. El entrenamiento se hace en Google C
 
 ## Punto de partida para la siguiente sesión
 
-La partición local derivada está creada y revisada. En Colab se comprobó la GPU, se subió el ZIP corregido y se validaron YAML, rutas, clases y estructura. La tercera ejecución completó 39 épocas, con mejor resultado en la época 24. En validación obtuvo P 0,387, R 0,272, mAP50 0,246 y mAP50-95 0,114. En la única evaluación de test, sobre 23 imágenes y 115 objetos, obtuvo P 0,453, R 0,257, mAP50 0,238 y mAP50-95 0,107. La precisión aumentó, mientras que recall y mAP bajaron levemente frente a validación. La comparación clase agnóstica con IoU 0,50 en 49 imágenes dio P 0,000 y R 0,000 para OpenCV, frente a P 0,505 y R 0,201 para YOLO a confianza 0,25. El criterio comparativo se cumple porque YOLO supera OpenCV en ambas métricas. El recall de YOLO sigue siendo demasiado bajo para el uso previsto. La tercera ejecución se conserva como candidata académica, no como sistema de asistencia real. El siguiente paso es sustituir la imagen negativa duplicada por una negativa válida, repetir solo la inferencia de Hello World y conservar el ZIP resultante. Después se completará la demo de presentación. No se volverá a Roboflow.
+La partición local derivada está creada y revisada. En Colab se comprobó la GPU, se subió el ZIP corregido y se validaron YAML, rutas, clases y estructura. La tercera ejecución completó 39 épocas, con mejor resultado en la época 24. En validación obtuvo P 0,387, R 0,272, mAP50 0,246 y mAP50-95 0,114. En la única evaluación de test, sobre 23 imágenes y 115 objetos, obtuvo P 0,453, R 0,257, mAP50 0,238 y mAP50-95 0,107. La precisión aumentó, mientras que recall y mAP bajaron levemente frente a validación. La comparación clase agnóstica con IoU 0,50 en 49 imágenes dio P 0,000 y R 0,000 para OpenCV, frente a P 0,505 y R 0,201 para YOLO a confianza 0,25. El criterio comparativo se cumple porque YOLO supera OpenCV en ambas métricas. El recall de YOLO sigue siendo demasiado bajo para el uso previsto. La tercera ejecución se conserva como candidata académica, no como sistema de asistencia real. El commit ya está en GitHub y el compañero ha sincronizado el repositorio. Los dos avances inmediatos son independientes: repetir Hello World con una imagen negativa válida y cerrar la revisión de fuentes/licencias y escenas similares. Después se completará la demo de presentación. No se volverá a Roboflow.
