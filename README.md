@@ -56,3 +56,15 @@ La tercera ejecución se eligió en validación y se evaluó una sola vez en el 
 ### Dataset v3 con augmenting fotométrico
 
 Se conserva v2 como base y se creó `data/roboflow/exports/v3-local/StepSafe_v3_aumentado.yolov11.zip` con una variante moderada de brillo/contraste por imagen de train: 256 train, 49 validación y 23 test. Las cajas se mantienen porque no se altera la geometría. El cuaderno permite usar este ZIP o el base. Compara los resultados de validación con las mismas condiciones; evalúa test una sola vez, después de elegir el modelo.
+
+### V4: test de robustez sintético
+
+`data/roboflow/exports/v4-local/StepSafe_v4_test_aumentado.yolov11.zip` conserva el test original de 23 imágenes y añade 46 variantes fotométricas en `test_augmented`, separadas del test normal. Usa [el cuaderno de evaluación v2/v3](notebooks/evaluar_v2_v3_test_aumentado.ipynb) para comparar ambos `best.pt` en los dos splits sin reentrenar. Las métricas sintéticas indican robustez a iluminación; no equivalen a una evaluación con nuevas escenas independientes.
+
+### V4: evaluación de robustez sintética
+
+V4 conserva el test original y añade 46 variantes sintéticas separadas. Para comparar los modelos existentes sin reentrenar, usa `notebooks/evaluar_v2_v3_test_aumentado.ipynb`; sube ese ZIP y los dos ZIPs de resultados. El test aumentado mide sensibilidad a brillo/contraste, no generalización a nuevas escenas.
+
+### Candidato provisional para la demo
+
+La comparación de test original y aumentado favorece globalmente a v3. Se conserva `results/modelos/candidato_actual/stepsafe_v3_best.pt` como candidato actual; revisa especialmente los postes, donde v2 tuvo mayor recall. La elección es provisional porque el test es pequeño y ya se había consultado en iteraciones anteriores.
