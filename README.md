@@ -68,3 +68,7 @@ V4 conserva el test original y añade 46 variantes sintéticas separadas. Para c
 ### Candidato provisional para la demo
 
 La comparación de test original y aumentado favorece globalmente a v3. Se conserva `results/modelos/candidato_actual/stepsafe_v3_best.pt` como candidato actual; revisa especialmente los postes, donde v2 tuvo mayor recall. La elección es provisional porque el test es pequeño y ya se había consultado en iteraciones anteriores.
+
+### Revisión visual de postes
+
+Para comparar dónde v2 y v3 omiten postes en las 49 imágenes de validación, abre `notebooks/revisar_postes_v2_v3.ipynb` en Colab. Sube el ZIP de datos v4 y los ZIPs de resultados v2/v3. El cuaderno usa confianza 0,25 e IoU 0,50, genera paneles v2/v3 donde algún modelo omite un poste y descarga CSV por clase y por imagen.

@@ -4,7 +4,8 @@
   "weights": "stepsafe_v3_best.pt",
   "source_results_zip": "stepsafe_v3_yolo11n_20261214_110629_resultados.zip",
   "sha256": "d17eb1a51103d7b86168c7dd5a78233562c550ffec0747847b4a258400cdac43",
-  "reason": "Mejor precisión y mAP50/mAP50-95 en test original y aumentado; recall global mejor en test original y prácticamente empatado en aumentado. Recall de poste menor que v2.",
+  "reason": "V3 conserva mejores métricas globales de test y mayor precisión; v2 detecta más postes en la revisión de validación a confianza 0,25 (21/140 frente a 17/140), con más falsas alarmas de poste (33 frente a 19). La elección depende de si se prioriza rendimiento global o recall de postes.",
   "evaluation_json": "../comparacion_modelos/comparacion_test_v2_v3.json",
-  "caveat": "El test tiene 23 imágenes, 8 fotogramas del mismo clip, y ya se había evaluado antes; las 46 variantes sintéticas derivan de esas mismas escenas."
+  "caveat": "El test tiene 23 imágenes, 8 fotogramas del mismo clip, y ya se había evaluado antes; las 46 variantes sintéticas derivan de esas mismas escenas.",
+  "validation_review": "../comparacion_modelos/revision_postes_v2_v3.md"
 }
